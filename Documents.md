@@ -5,4 +5,3 @@
 ## [Group Conceptual Design](https://github.com/ERAU-Atlas/Atlas_Project/files/13079411/Group_CoDR_Document.docx)
 
 ## [Specifications](https://github.com/ERAU-Atlas/Atlas_Project/files/13079412/Specs_Document.docx)
-
