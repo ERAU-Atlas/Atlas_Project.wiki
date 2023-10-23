@@ -10,11 +10,13 @@ Decided on group Conceptual Design, Created Morphological chart and Decision mat
 ### Week 4 (9/25)
 Conceptual Design Presentation and Document submission
 
-### Week 3 (9/18) - Literature Review Presentation and Document submission
+### Week 3 (9/18)
+Literature Review Presentation and Document submission
 Finalize research and take measurements of staircases around campus
     Deliverables - Individual Conceptual Design Review
         - Document due (9/27)
-### Week 2 (9/11) - Design Requirement Presentation and Start Literature, Standards, and Patent Search Presentation
+### Week 2 (9/11)
+Design Requirement Presentation and Start Literature, Standards, and Patent Search Presentation
     Deliverables- Present Literature and Literature Review Document
 ### Week 1 (9/4)
 Website created and logo finalized 
