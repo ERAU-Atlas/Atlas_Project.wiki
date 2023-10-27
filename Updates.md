@@ -1,3 +1,6 @@
+### Week 8 (10/23)
+Week 8 is is the first week of our Preliminary Design Review preparations. We spent the beginning of this week migrating to GitHub for our file storage as well as for our project management. We've spent a fair bit of time setting up Gantt charts and working on deciding due dates for the upcoming milestones. In addition to these we've made big decisions regarding our conceptual design. After re-evaluating our possible configurations including new motor options and leg actuation methods, we've moved form a six-legged robot with feet to a four legged robot with wheels on each foot. This allows us to remove the 3rd degree of freedom from the shoulder joints, and simplify our design's complexity while improving it's functionality. This will allow for better mobility, better control, higher speed, and various other improvements.
+
 ### Week 7 (10/16)
 This week we ironed out our specifications for the corresponding milestone, and focused a lot on aiming our design towards realism by altering some of our requirements. We've moved to a 1/4 scale for our physical model, and we're now designing our system specifically based on the staircase in the front of building 76 on campus.
 
