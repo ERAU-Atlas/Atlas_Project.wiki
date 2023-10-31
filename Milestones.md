@@ -6,4 +6,4 @@
 
 ## [Specifications](https://github.com/ERAU-Atlas/Atlas_Project/files/13079412/Specs_Document.docx)
 
-## [Preliminary Design Review](Prelim/Milestones/Preliminary Design Review)
+## [Preliminary Design Review](https://github.com/ERAU-Atlas/Atlas_Project/tree/main/Prelim/Milestones/Preliminary%20Design%20Review)
