@@ -1,4 +1,17 @@
-### Week 9 (10/30)
+### Week 14 (12/04-12/08)
+Week 14 has been a continuation of our paper/presentation/poster work from the previous week. We're finalizing our work and getting ready for presentations. The PDR paper itself is coming along well, and the presentation with the poster along with it.
+
+### Week 13 (11/27-12/01)
+Week 13 is a continuation of our remote work from week 12, and a lot of managerial work will take place this week. We're working hard on planning things out really particularly so that we can have our paper, presentation, and poster all done on time. At this point, we're going to stop any additional engineering work, and write the paper we can at this moment, after our big milestones have been met, we can re-evaluate and plan our next steps.
+
+### Week 12 (11/20-11/24)
+Week 12 is the week of Thanksgiving, As such we will work here and there on getting the circuit diagrams updated, along with setting some ground work for the [PDR]() paper and presentation.
+
+### Week 11 (11/13-11/17)
+
+### Week 10 (11/06-11/10)
+
+### Week 9 (10/30-11/03)
 Week 9 is a continuation of our PDR preparations. At the beginning of the week, we started finalizing the CAD model design, started the recursive forward kinematics in MATLAB, and finished the exigence research. The CAD model required some brainstorming for how we were going to connect the drive screw to the motor and we still need to discuss the materials for the system the drive screw will be on. The recursive forward kinematic code was nearly completed by the end of this week, we just need the finalized CAD model to be finished to finalize the MATLAB code. At the end of the week, we started working on the cost breakdown sheet and the software flowchart. The software flowchart will be broken down into two sections, one for the operator and one for the system. 
 
 ### Week 8 (10/23)
