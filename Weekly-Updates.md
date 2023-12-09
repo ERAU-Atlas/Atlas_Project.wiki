@@ -5,7 +5,7 @@ Week 14 has been a continuation of our paper/presentation/poster work from the p
 Week 13 is a continuation of our remote work from week 12, and a lot of managerial work will take place this week. We're working hard on planning things out really particularly so that we can have our paper, presentation, and poster all done on time. At this point, we're going to stop any additional engineering work, and write the paper we can at this moment, after our big milestones have been met, we can re-evaluate and plan our next steps.
 
 ### Week 12 (11/20-11/24)
-Week 12 is the week of Thanksgiving, As such we will work here and there on getting the circuit diagrams updated, along with setting some ground work for the [PDR]() paper and presentation.
+Week 12 is the week of Thanksgiving, As such we will work here and there on getting the circuit diagrams updated, along with setting some ground work for the [PDR](https://github.com/ERAU-Atlas/Atlas_Project/tree/main/Prelim/Milestones/Preliminary%20Design%20Review) [paper](https://github.com/ERAU-Atlas/Atlas_Project/blob/main/Prelim/Milestones/Preliminary%20Design%20Review/Paper/NEW%20ATLAS%20Prelim.docx) and [presentation](https://github.com/ERAU-Atlas/Atlas_Project/blob/main/Prelim/Milestones/Preliminary%20Design%20Review/Presentation/ATLAS%20Prelim%20Presentation.pptx).
 
 ### Week 11 (11/13-11/17)
 
