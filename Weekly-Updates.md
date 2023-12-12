@@ -8,8 +8,11 @@ Week 13 is a continuation of our remote work from week 12, and a lot of manageri
 Week 12 is the week of Thanksgiving, As such we will work here and there on getting the circuit diagrams updated, along with setting some ground work for the [PDR](https://github.com/ERAU-Atlas/Atlas_Project/tree/main/Prelim/Milestones/Preliminary%20Design%20Review) [paper](https://github.com/ERAU-Atlas/Atlas_Project/blob/main/Prelim/Milestones/Preliminary%20Design%20Review/Paper/NEW%20ATLAS%20Prelim.docx) and [presentation](https://github.com/ERAU-Atlas/Atlas_Project/blob/main/Prelim/Milestones/Preliminary%20Design%20Review/Presentation/ATLAS%20Prelim%20Presentation.pptx).
 
 ### Week 11 (11/13-11/17)
+This week was more various work on our own separate fields,plus we got a 3D printed model of the old leg version back from the rapid prototyping lab, so we can use that as a visual aid from now on.
+
 
 ### Week 10 (11/06-11/10)
+This week we worked more on our PDR as well as updates to the various simulations. Also, this week we completed the first full assembly model of the system, so we can now have a much better picture of how the whole thing looks and fits together.
 
 ### Week 9 (10/30-11/03)
 Week 9 is a continuation of our PDR preparations. At the beginning of the week, we started finalizing the CAD model design, started the recursive forward kinematics in MATLAB, and finished the exigence research. The CAD model required some brainstorming for how we were going to connect the drive screw to the motor and we still need to discuss the materials for the system the drive screw will be on. The recursive forward kinematic code was nearly completed by the end of this week, we just need the finalized CAD model to be finished to finalize the MATLAB code. At the end of the week, we started working on the cost breakdown sheet and the software flowchart. The software flowchart will be broken down into two sections, one for the operator and one for the system. 
